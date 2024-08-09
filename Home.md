@@ -42,7 +42,7 @@ fn main() -> Result<()> {
     type F = <C as GenericConfig<D>>::F;
 ```
 
-Here, the `main` function is defined. The constant `D` represents the dimensionality of the field, and `C` is the configuration type using PoseidonGoldilocks, a cryptographic hash function. `F` represents the field type used in this configuration.
+Here, the `main` function is defined with some initial parameters to be used.
 
 **3. Generating Random Values**
 
