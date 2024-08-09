@@ -195,4 +195,4 @@ This helper function computes the inner product of two vectors, which is used in
 
 ## Conclusion
 
-The code provided demonstrates the use of LWE and homomorphic addition in a zero-knowledge circuit using Plonky2. By carefully constructing the circuit and verifying the operations within it, this code ensures that the operations on encrypted data are performed correctly without revealing the underlying data.
+The code demonstrates the use of LWE and homomorphic addition in a zero-knowledge circuit using Plonky2. By carefully constructing the circuit and verifying the operations within it, this code ensures that the operations on encrypted data are performed correctly without revealing the underlying data.
